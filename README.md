@@ -1,9 +1,25 @@
 <!-- ### Hi there 👋 -->
 
-### ℹ️ About me
-I work as a Python Developer.
+# 👋 Hi, I'm Tomasz Drozdowski
 
-I have a background in Mechatronics. My previous role was Robotics Engineer. 🤖
+## 💼 Software Engineer @ IBM
+Working with AI technologies and IBM watsonx code assistant
+
+## 🔧 Technical Skills
+- **Languages:** Python
+- **Focus Areas:** AI, Automation, IBM watsonx
+- **Background:** Web Development, Robotics Engineering
+
+## 🌱 Interests
+- Artificial Intelligence
+- Automation Technologies
+- Microcontrollers & Embedded Systems
+
+## 🌍 Location
+Cracow, Poland
+
+## 📫 Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tomasz-drozdowski)
 
 <!--
 **todr93/todr93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
